@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.employee.controller.EmployeeControllerTest" time="4.354" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\spring_workspace\spring-proj-setup-basic\target\test-classes;D:\spring_workspace\spring-proj-setup-basic\target\classes;C:\Users\Admin\.m2\repository\org\springframework\spring-webmvc\6.1.14\spring-webmvc-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-aop\6.1.14\spring-aop-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-beans\6.1.14\spring-beans-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-context\6.1.14\spring-context-6.1.14.jar;C:\Users\Admin\.m2\repository\io\micrometer\micrometer-observation\1.12.11\micrometer-observation-1.12.11.jar;C:\Users\Admin\.m2\repository\io\micrometer\micrometer-commons\1.12.11\micrometer-commons-1.12.11.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-core\6.1.14\spring-core-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-jcl\6.1.14\spring-jcl-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-expression\6.1.14\spring-expression-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-web\6.1.14\spring-web-6.1.14.jar;C:\Users\Admin\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.2\jackson-databind-2.18.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.2\jackson-annotations-2.18.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.2\jackson-core-2.18.2.jar;C:\Users\Admin\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-classic\1.5.12\logback-classic-1.5.12.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-core\1.5.12\logback-core-1.5.12.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\Admin\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Admin\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\Admin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\Admin\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-test\6.1.14\spring-test-6.1.14.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Admin\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\Admin\.m2\repository\net\minidev\json-smart\2.5.0\json-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\net\minidev\accessors-smart\2.5.0\accessors-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\Admin\AppData\Local\Temp\surefire16240219421220226110\surefirebooter-20260405193832623_3.jar C:\Users\Admin\AppData\Local\Temp\surefire16240219421220226110 2026-04-05T19-38-32_335-jvmRun1 surefire-20260405193832623_1tmp surefire_0-20260405193832623_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\spring_workspace\spring-proj-setup-basic\target\test-classes;D:\spring_workspace\spring-proj-setup-basic\target\classes;C:\Users\Admin\.m2\repository\org\springframework\spring-webmvc\6.1.14\spring-webmvc-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-aop\6.1.14\spring-aop-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-beans\6.1.14\spring-beans-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-context\6.1.14\spring-context-6.1.14.jar;C:\Users\Admin\.m2\repository\io\micrometer\micrometer-observation\1.12.11\micrometer-observation-1.12.11.jar;C:\Users\Admin\.m2\repository\io\micrometer\micrometer-commons\1.12.11\micrometer-commons-1.12.11.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-core\6.1.14\spring-core-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-jcl\6.1.14\spring-jcl-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-expression\6.1.14\spring-expression-6.1.14.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-web\6.1.14\spring-web-6.1.14.jar;C:\Users\Admin\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.2\jackson-databind-2.18.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.2\jackson-annotations-2.18.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.2\jackson-core-2.18.2.jar;C:\Users\Admin\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-classic\1.5.12\logback-classic-1.5.12.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-core\1.5.12\logback-core-1.5.12.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\Admin\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Admin\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\Admin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\Admin\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\Admin\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\Admin\.m2\repository\org\springframework\spring-test\6.1.14\spring-test-6.1.14.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Admin\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\Admin\.m2\repository\net\minidev\json-smart\2.5.0\json-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\net\minidev\accessors-smart\2.5.0\accessors-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Admin"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\spring_workspace\spring-proj-setup-basic"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Admin\AppData\Local\Temp\surefire16240219421220226110\surefirebooter-20260405193832623_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="Admin"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Admin\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Admin\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="D:\spring_workspace\spring-proj-setup-basic"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Java\jdk-21.0.10\bin;C:\Python313\Scripts\;C:\Python313\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.9\bin;C:\Program Files\OpenSSL-Win64\bin;C:\Program Files\OpenSSL-Win64\bin\openssl.cfg;C:\Program Files\cursor\resources\app\bin;;C:\Program Files\Docker\Docker\resources\bin;C:\Users\Admin\AppData\Local\Microsoft\WindowsApps;C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Admin\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1\bin;;D:\HOMEWARE;C:\Users\Admin\AppData\Local\Programs\cursor\resources\app\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="getAllEmployees_returnsJsonArray" classname="com.example.employee.controller.EmployeeControllerTest" time="0.443">
+    <system-out><![CDATA[19:38:35.174 [main] DEBUG org.springframework.test.context.web.WebTestContextBootstrapper -- Using ContextCustomizerFactory implementations for test class [EmployeeControllerTest]: [MockServerContainerContextCustomizerFactory, DynamicPropertiesContextCustomizerFactory]
+19:38:35.212 [main] DEBUG org.springframework.test.context.web.WebTestContextBootstrapper -- Using ContextCustomizers for test class [EmployeeControllerTest]: []
+19:38:35.412 [main] DEBUG org.springframework.test.context.util.TestContextSpringFactoriesUtils -- Skipping candidate TestExecutionListener [org.springframework.test.context.observation.MicrometerObservationRegistryTestExecutionListener] due to a missing dependency. Specify custom TestExecutionListener classes or make the default TestExecutionListener classes and their required dependencies available. Offending class: io.micrometer.context.ThreadLocalAccessor. MicrometerObservationRegistryTestExecutionListener requires io.micrometer:micrometer-observation:1.10.8 or higher and io.micrometer:context-propagation:1.0.3 or higher.
+19:38:35.416 [main] DEBUG org.springframework.test.context.util.TestContextSpringFactoriesUtils -- Skipping candidate TestExecutionListener [org.springframework.test.context.transaction.TransactionalTestExecutionListener] due to a missing dependency. Specify custom TestExecutionListener classes or make the default TestExecutionListener classes and their required dependencies available. Offending class: org/springframework/transaction/interceptor/TransactionAttributeSource
+19:38:35.421 [main] DEBUG org.springframework.test.context.util.TestContextSpringFactoriesUtils -- Skipping candidate TestExecutionListener [org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener] due to a missing dependency. Specify custom TestExecutionListener classes or make the default TestExecutionListener classes and their required dependencies available. Offending class: org/springframework/transaction/interceptor/TransactionAttribute
+19:38:35.427 [main] DEBUG org.springframework.test.context.web.WebTestContextBootstrapper -- Using TestExecutionListeners for test class [EmployeeControllerTest]: [ServletTestExecutionListener, DirtiesContextBeforeModesTestExecutionListener, ApplicationEventsTestExecutionListener, DependencyInjectionTestExecutionListener, DirtiesContextTestExecutionListener, EventPublishingTestExecutionListener]
+19:38:35.450 [main] DEBUG org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener -- Before test class: class [EmployeeControllerTest], class annotated with @DirtiesContext [false] with mode [null]
+19:38:35.522 [main] DEBUG org.springframework.test.context.web.AbstractGenericWebContextLoader -- Loading WebApplicationContext for test class com.example.employee.controller.EmployeeControllerTest
+19:38:35.745 [main] DEBUG org.springframework.web.context.support.StandardServletEnvironment -- Activating profiles []
+19:38:35.748 [main] DEBUG org.springframework.test.context.web.AnnotationConfigWebContextLoader -- Registering annotated classes: [class com.example.employee.config.WebConfig]
+19:38:35.879 [main] DEBUG org.springframework.web.context.support.GenericWebApplicationContext -- Refreshing org.springframework.web.context.support.GenericWebApplicationContext@50f6ac94
+19:38:35.942 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.annotation.internalConfigurationAnnotationProcessor'
+19:38:36.400 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [D:\spring_workspace\spring-proj-setup-basic\target\classes\com\example\employee\controller\EmployeeController.class]
+19:38:36.407 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [D:\spring_workspace\spring-proj-setup-basic\target\classes\com\example\employee\service\EmployeeService.class]
+19:38:37.178 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerProcessor'
+19:38:37.184 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerFactory'
+19:38:37.189 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.annotation.internalAutowiredAnnotationProcessor'
+19:38:37.199 [main] DEBUG org.springframework.ui.context.support.UiApplicationContextUtils -- Unable to locate ThemeSource with name 'themeSource': using default [org.springframework.ui.context.support.ResourceBundleThemeSource@3f446bef]
+19:38:37.205 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'webConfig'
+19:38:37.213 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'employeeController'
+19:38:37.229 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'employeeService'
+19:38:37.236 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'employeeController' via constructor to bean named 'employeeService'
+19:38:37.238 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.config.annotation.DelegatingWebMvcConfiguration'
+19:38:37.289 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'requestMappingHandlerMapping'
+19:38:37.299 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcContentNegotiationManager'
+19:38:37.320 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcConversionService'
+19:38:37.486 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcResourceUrlProvider'
+19:38:37.496 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'requestMappingHandlerMapping' via factory method to bean named 'mvcContentNegotiationManager'
+19:38:37.496 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'requestMappingHandlerMapping' via factory method to bean named 'mvcConversionService'
+19:38:37.496 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'requestMappingHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+19:38:37.611 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 
+	c.e.e.c.EmployeeController:
+	{GET [/myapi/employees]}: getAllEmployees()
+	{GET [/myapi/employees/{id}]}: getEmployeeById(Long)
+19:38:37.629 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- 2 mappings in 'requestMappingHandlerMapping'
+19:38:37.630 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcPatternParser'
+19:38:37.632 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcUrlPathHelper'
+19:38:37.635 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcPathMatcher'
+19:38:37.635 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'viewControllerHandlerMapping'
+19:38:37.641 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'viewControllerHandlerMapping' via factory method to bean named 'mvcConversionService'
+19:38:37.641 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'viewControllerHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+19:38:37.641 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'beanNameHandlerMapping'
+19:38:37.647 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'beanNameHandlerMapping' via factory method to bean named 'mvcConversionService'
+19:38:37.647 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'beanNameHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+19:38:37.650 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 'beanNameHandlerMapping' {}
+19:38:37.657 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'routerFunctionMapping'
+19:38:37.657 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'routerFunctionMapping' via factory method to bean named 'mvcConversionService'
+19:38:37.657 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'routerFunctionMapping' via factory method to bean named 'mvcResourceUrlProvider'
+19:38:37.928 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'resourceHandlerMapping'
+19:38:37.929 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'resourceHandlerMapping' via factory method to bean named 'mvcContentNegotiationManager'
+19:38:37.929 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'resourceHandlerMapping' via factory method to bean named 'mvcConversionService'
+19:38:37.929 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'resourceHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+19:38:37.930 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'defaultServletHandlerMapping'
+19:38:37.932 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'requestMappingHandlerAdapter'
+19:38:37.934 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcValidator'
+19:38:37.935 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'requestMappingHandlerAdapter' via factory method to bean named 'mvcContentNegotiationManager'
+19:38:37.935 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'requestMappingHandlerAdapter' via factory method to bean named 'mvcConversionService'
+19:38:37.935 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'requestMappingHandlerAdapter' via factory method to bean named 'mvcValidator'
+19:38:37.980 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter -- ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+19:38:38.018 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'handlerFunctionAdapter'
+19:38:38.023 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcUriComponentsContributor'
+19:38:38.027 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'mvcUriComponentsContributor' via factory method to bean named 'mvcConversionService'
+19:38:38.027 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'mvcUriComponentsContributor' via factory method to bean named 'requestMappingHandlerAdapter'
+19:38:38.031 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'httpRequestHandlerAdapter'
+19:38:38.033 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'simpleControllerHandlerAdapter'
+19:38:38.035 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'handlerExceptionResolver'
+19:38:38.035 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'handlerExceptionResolver' via factory method to bean named 'mvcContentNegotiationManager'
+19:38:38.041 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver -- ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+19:38:38.044 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcViewResolver'
+19:38:38.044 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'mvcViewResolver' via factory method to bean named 'mvcContentNegotiationManager'
+19:38:38.057 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'localeResolver'
+19:38:38.064 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'themeResolver'
+19:38:38.066 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'flashMapManager'
+19:38:38.066 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'viewNameTranslator'
+19:38:38.094 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 0, missCount = 1, failureCount = 0]
+19:38:38.098 [main] DEBUG org.springframework.test.context.web.ServletTestExecutionListener -- Setting up MockHttpServletRequest, MockHttpServletResponse, ServletWebRequest, and RequestContextHolder for test class com.example.employee.controller.EmployeeControllerTest
+19:38:38.116 [main] DEBUG org.springframework.test.context.support.DependencyInjectionTestExecutionListener -- Performing dependency injection for test class com.example.employee.controller.EmployeeControllerTest
+19:38:38.116 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 1, missCount = 1, failureCount = 0]
+19:38:38.122 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 2, missCount = 1, failureCount = 0]
+19:38:38.138 [main] DEBUG org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener -- Before test method: class [EmployeeControllerTest], method [getAllEmployees_returnsJsonArray], class annotated with @DirtiesContext [false] with mode [null], method annotated with @DirtiesContext [false] with mode [null]
+19:38:38.139 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 3, missCount = 1, failureCount = 0]
+19:38:38.179 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+19:38:38.180 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+19:38:38.182 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected AcceptHeaderLocaleResolver
+19:38:38.182 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected FixedThemeResolver
+19:38:38.184 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@3b7b05a8
+19:38:38.185 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected org.springframework.web.servlet.support.SessionFlashMapManager@3d36dff4
+19:38:38.186 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+19:38:38.188 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 5 ms
+19:38:38.191 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 4, missCount = 1, failureCount = 0]
+19:38:38.245 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- GET "/myapi/employees", parameters={}
+19:38:38.262 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- Mapped to com.example.employee.controller.EmployeeController#getAllEmployees()
+19:38:38.315 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor -- Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+19:38:38.318 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor -- Writing [[com.example.employee.model.Employee@5c10285a, com.example.employee.model.Employee@6b667cb3, com.exa (truncated)...]
+19:38:38.405 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Completed 200 OK
+19:38:38.504 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $
+19:38:38.532 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $[0]['name']
+19:38:38.534 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $[1]['name']
+19:38:38.536 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $[2]['name']
+19:38:38.539 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 5, missCount = 1, failureCount = 0]
+19:38:38.543 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 6, missCount = 1, failureCount = 0]
+19:38:38.544 [main] DEBUG org.springframework.test.context.support.DirtiesContextTestExecutionListener -- After test method: class [EmployeeControllerTest], method [getAllEmployees_returnsJsonArray], class annotated with @DirtiesContext [false] with mode [null], method annotated with @DirtiesContext [false] with mode [null]
+19:38:38.544 [main] DEBUG org.springframework.test.context.web.ServletTestExecutionListener -- Resetting RequestContextHolder for test class com.example.employee.controller.EmployeeControllerTest
+]]></system-out>
+  </testcase>
+  <testcase name="getEmployeeById_returnsEmployeeWhenFound" classname="com.example.employee.controller.EmployeeControllerTest" time="0.066">
+    <system-out><![CDATA[19:38:38.570 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 7, missCount = 1, failureCount = 0]
+19:38:38.571 [main] DEBUG org.springframework.test.context.web.ServletTestExecutionListener -- Setting up MockHttpServletRequest, MockHttpServletResponse, ServletWebRequest, and RequestContextHolder for test class com.example.employee.controller.EmployeeControllerTest
+19:38:38.572 [main] DEBUG org.springframework.test.context.support.DependencyInjectionTestExecutionListener -- Performing dependency injection for test class com.example.employee.controller.EmployeeControllerTest
+19:38:38.572 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 8, missCount = 1, failureCount = 0]
+19:38:38.573 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 9, missCount = 1, failureCount = 0]
+19:38:38.582 [main] DEBUG org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener -- Before test method: class [EmployeeControllerTest], method [getEmployeeById_returnsEmployeeWhenFound], class annotated with @DirtiesContext [false] with mode [null], method annotated with @DirtiesContext [false] with mode [null]
+19:38:38.583 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 10, missCount = 1, failureCount = 0]
+19:38:38.583 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+19:38:38.584 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+19:38:38.585 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected AcceptHeaderLocaleResolver
+19:38:38.585 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected FixedThemeResolver
+19:38:38.586 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@3b7b05a8
+19:38:38.587 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected org.springframework.web.servlet.support.SessionFlashMapManager@3d36dff4
+19:38:38.587 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+19:38:38.587 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 3 ms
+19:38:38.588 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 11, missCount = 1, failureCount = 0]
+19:38:38.589 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- GET "/myapi/employees/1", parameters={}
+19:38:38.590 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- Mapped to com.example.employee.controller.EmployeeController#getEmployeeById(Long)
+19:38:38.632 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor -- Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+19:38:38.632 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor -- Writing [com.example.employee.model.Employee@5c10285a]
+19:38:38.634 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Completed 200 OK
+19:38:38.634 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['id']
+19:38:38.635 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['name']
+19:38:38.635 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['department']
+19:38:38.636 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['email']
+19:38:38.636 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 12, missCount = 1, failureCount = 0]
+19:38:38.637 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 13, missCount = 1, failureCount = 0]
+19:38:38.637 [main] DEBUG org.springframework.test.context.support.DirtiesContextTestExecutionListener -- After test method: class [EmployeeControllerTest], method [getEmployeeById_returnsEmployeeWhenFound], class annotated with @DirtiesContext [false] with mode [null], method annotated with @DirtiesContext [false] with mode [null]
+19:38:38.638 [main] DEBUG org.springframework.test.context.web.ServletTestExecutionListener -- Resetting RequestContextHolder for test class com.example.employee.controller.EmployeeControllerTest
+]]></system-out>
+  </testcase>
+  <testcase name="getEmployeeById_returns404WhenMissing" classname="com.example.employee.controller.EmployeeControllerTest" time="0.021">
+    <system-out><![CDATA[19:38:38.645 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 14, missCount = 1, failureCount = 0]
+19:38:38.645 [main] DEBUG org.springframework.test.context.web.ServletTestExecutionListener -- Setting up MockHttpServletRequest, MockHttpServletResponse, ServletWebRequest, and RequestContextHolder for test class com.example.employee.controller.EmployeeControllerTest
+19:38:38.645 [main] DEBUG org.springframework.test.context.support.DependencyInjectionTestExecutionListener -- Performing dependency injection for test class com.example.employee.controller.EmployeeControllerTest
+19:38:38.646 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 15, missCount = 1, failureCount = 0]
+19:38:38.647 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 16, missCount = 1, failureCount = 0]
+19:38:38.650 [main] DEBUG org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener -- Before test method: class [EmployeeControllerTest], method [getEmployeeById_returns404WhenMissing], class annotated with @DirtiesContext [false] with mode [null], method annotated with @DirtiesContext [false] with mode [null]
+19:38:38.650 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 17, missCount = 1, failureCount = 0]
+19:38:38.650 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+19:38:38.650 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+19:38:38.650 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected AcceptHeaderLocaleResolver
+19:38:38.650 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected FixedThemeResolver
+19:38:38.650 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@3b7b05a8
+19:38:38.650 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Detected org.springframework.web.servlet.support.SessionFlashMapManager@3d36dff4
+19:38:38.650 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+19:38:38.650 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+19:38:38.650 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 18, missCount = 1, failureCount = 0]
+19:38:38.650 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- GET "/myapi/employees/999", parameters={}
+19:38:38.650 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- Mapped to com.example.employee.controller.EmployeeController#getEmployeeById(Long)
+19:38:38.650 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor -- Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+19:38:38.650 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor -- Nothing to write: null body
+19:38:38.650 [main] DEBUG org.springframework.test.web.servlet.TestDispatcherServlet -- Completed 404 NOT_FOUND
+19:38:38.650 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 19, missCount = 1, failureCount = 0]
+19:38:38.650 [main] DEBUG org.springframework.test.context.cache -- Spring test ApplicationContext cache statistics: [DefaultContextCache@65bb9029 size = 1, maxSize = 32, parentContextCount = 0, hitCount = 20, missCount = 1, failureCount = 0]
+19:38:38.666 [main] DEBUG org.springframework.test.context.support.DirtiesContextTestExecutionListener -- After test method: class [EmployeeControllerTest], method [getEmployeeById_returns404WhenMissing], class annotated with @DirtiesContext [false] with mode [null], method annotated with @DirtiesContext [false] with mode [null]
+19:38:38.666 [main] DEBUG org.springframework.test.context.web.ServletTestExecutionListener -- Resetting RequestContextHolder for test class com.example.employee.controller.EmployeeControllerTest
+]]></system-out>
+  </testcase>
+</testsuite>
